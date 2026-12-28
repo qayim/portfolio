@@ -2,300 +2,75 @@
 <html lang="en">
 
 <head>
-	<title>Qayim's Projects</title>
 	<meta charset="utf-8">
+	<title>Projects by Qayim Norizan</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-		integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-	<link rel="stylesheet" href="index.css">
+	<meta name="description" content="AI, enterprise, web and mobile projects by Qayim Norizan, with live apps, demos and source code.">
+	<meta property="og:title" content="Projects by Qayim Norizan">
+	<meta property="og:description" content="AI, enterprise, web and mobile projects by Qayim Norizan, with live apps, demos and source code.">
+	<meta property="og:image" content="https://qayim.github.io/portfolio/img/profilepic.png">
 	<link rel="icon" href="img/icon.ico">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;700;800&display=swap">
+	<link rel="stylesheet" href="index.css">
 </head>
 
-
-<body class="bg-light">
-
-	<!--Navbar start-->
-	<nav class="navbar fixed-top shadow-sm bg-nav">
-		<div class="container-lg">
-			<a href="javascript:void(0);" class="icon1" onclick="myFunction()">
-				<p>=</p>
-			</a>
+<body>
+	<a class="skip" href="#main">Skip to content</a>
+	<header class="top">
+		<div class="wrap">
+			<a class="brand" href="index.html">Qayim Norizan</a>
+			<button class="btn menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+			<nav class="links" id="links" aria-label="Main">
+				<a href="index.html">Home</a>
+				<a href="projects.html" aria-current="page">Projects</a>
+				<a href="experience.html">Experience</a>
+				<a href="aboutMe.html">About</a>
+				<a href="contactMe.html">Contact</a>
+			</nav>
 		</div>
-		<div class="container-lg">
-			<a href="https://qayim.github.io/portfolio" class="navBtn">Homepage</a>
-			<a href="https://qayim.github.io/portfolio/projects" class="navBtn active-page">Projects</a>
-			<a href="https://qayim.github.io/portfolio/aboutMe" class="navBtn">About Me</a>
-			<a href="https://qayim.github.io/portfolio/experience" class="navBtn">Experiences</a>
-			<a href="https://qayim.github.io/portfolio/contactMe" class="navBtn">Contact Me</a>
-		</div>
-		<div class="container-lg">
-			<a href="javascript:void(0);" class="icon" onclick="myFunction()">
-				<p>=</p>
-			</a>
-		</div>
-	</nav>
-	<!--Navbar ends-->
+	</header>
 
-	<!--WORK - ITM STARTS-->
-	<section class="home py-5 bg-page">
-	<div class="container">
-		<div class="col-lg-8 workHiltiTitle">
-			<div class="section-title">
-				<h2 class="fw-bold mb-5">Work - ITM</h2>
+	<main id="main">
+<section class="head">
+			<div class="wrap">
+				<h1>Projects</h1>
+				<p class="lede">Enterprise systems I helped deliver at work, and the apps I build for myself. Many are live, so go ahead and try them.</p>
 			</div>
-		</div>
-	</div>
-
-	
-	<div class="row centered-row">
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">ITM</p>
-			<img class="laptop" src="img/projects/itm.png">
-			<p>A robust, dual-industry ERP solution designed to streamline complex operations for the motorcycle retail and waste management sectors.</p>
-		</div>
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">KDEB</p>
-			<img class="laptop" src="img/projects/kdeb.png">
-			<p>A tailor-made ERP transformation for a large-scale recycling center, replacing manual workflows with digital-first process automation.</p>
-		</div>
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">Commission Module</p>
-			<img class="laptop" src="img/projects/commissionModule.png">
-			<p>A specialized financial engine for the motorcycle industry designed to automate commission tracking and forecast future payouts.</p>
-		</div>
-	</div>
-	<!--WORK - ITM ENDS-->
-
-	<!--WORK - HILTI STARTS-->
-	<div class="container">
-		<div class="col-lg-8 workHiltiTitle">
-			<div class="section-title">
-				<h2 class="fw-bold mb-5">Work - HILTI</h2>
+		</section>
+		<section class="band">
+			<div class="wrap">
+				<div class="tools">
+					<button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+					<button class="chip" type="button" data-filter="ai" aria-pressed="false">AI</button>
+					<button class="chip" type="button" data-filter="work" aria-pressed="false">Work</button>
+					<button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
+					<button class="chip" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
+					<label class="sr" for="search">Search projects</label>
+					<input id="search" type="search" placeholder="Search, such as React or SAP">
+				</div>
+				<p class="count" id="count" aria-live="polite"></p>
+				<div class="grid" id="grid"></div>
+				<noscript><p>The project list needs JavaScript. You can also see the code <a href="https://github.com/qayim">on GitHub</a>.</p></noscript>
+				<div class="actions"><a class="btn" href="https://github.com/qayim?tab=repositories">See every repository on GitHub</a></div>
 			</div>
-		</div>
-	</div>
+		</section>
+	</main>
 
-	
-	<div class="row centered-row">
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">CX Score</p>
-			<img class="laptop" src="img/projects/cxScore.png">
-			<p>Initiative to increase CX Score from 60% to 80% by end of 2025. Current CX Score (September 2025) is 85%.</p>
+	<footer>
+		<div class="wrap">
+			<h2>Let's make your workflow less 'meh' and more 'magic'</h2>
+			<nav aria-label="Contact links">
+				<a href="mailto:qayim00@gmail.com">Email</a>
+				<a href="https://wa.me/601133418165">WhatsApp</a>
+				<a href="https://www.linkedin.com/in/qayim-norizan-572b7b1bb/">LinkedIn</a>
+				<a href="https://github.com/qayim">GitHub</a>
+				<a href="https://drive.google.com/file/d/1JPqDDqygAhEkUpgJsLZcMQ3q4OxvygoF/view?usp=sharing">Résumé</a>
+			</nav>
 		</div>
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">T-Rex</p>
-			<img class="laptop" src="img/projects/trex.png">
-			<p>Tranparent Repair Experience provides customers with real time updates on the repair of their tool for each step of the journey.</p>
-		</div>
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">AMS Emails</p>
-			<img class="phone" src="img/projects/AMS5.png">
-			<p>AMS1 until AMS7 emails to help proactively keep customers on loop on the tool during repair process.</p>
-		</div>
-	</div>
-	<!--WORK - HILTI ENDS-->
-
-	<!--WORK - FINEXUS STARTS-->
-	<div class="container">
-		<div class="col-lg-8 work-section-title">
-			<div class="section-title">
-				<h2 class="fw-bold mb-5">Work - FINEXUS</h2>
-			</div>
-		</div>
-	</div>
-
-	
-	<div class="row centered-row">
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">Kaayaku</p>
-			<img class="phone" src="img/projects/kayaaku.png">
-			<p>E-Wallet app to help anyone with transferring money or paying on a daily basis.</p>
-		</div>
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">GoPayz</p>
-			<img class="phone" src="img/projects/goPayz.png">
-			<p>E-Wallet app catered to the corporate users, mainly by UMobile employees.</p>
-		</div>
-		<div class="col-sm-12 col-xl-3 projectCard">
-			<p class="fs-3">FIDU</p>
-			<img class="phone" src="img/projects/fidu.png">
-			<p>Invoice management application that helps with invoice tracking through seamless connectivity with E-Wallet app.</p>
-		</div>
-	</div>
-
-
-	<!--WORK - FINEXUS ENDS-->
-
-	<!--EXTRAS STARTS-->
-	<div class="container">
-		<div class="col-lg-8 work-section-title">
-			<div class="section-title">
-				<h2 class="fw-bold mb-5">Extras</h2>
-			</div>
-		</div>
-	</div>
-
-	<!-- ALWAYS VISIBLE - First 3 cards -->
-	<div class="row">
-		<div class="col shadow-sm extraProjectCard">
-			<img class="phone" src="img/phone view thumbnail/putrafresh.png">
-			<p class="fs-3">PutraFresh</p>
-			<a href="#" class="btn px-3 btn-primary-dark">Demo</a>
-			<a href="#" class="btn px-3 btn-primary-dark">GitHub</a>
-			<p>Web Application where users can buy fresh groceries from local community farmers. Users(Farmers) can also
-				upload their own products</p>
-		</div>
-		<div class="col shadow-sm extraProjectCard">
-			<img class="phone" src="img/phone view thumbnail/esurat.png">
-			<p class="fs-3">eSurat+</p>
-			<a href="#" class="btn px-3 btn-primary-dark">Demo</a>
-			<a href="#" class="btn px-3 btn-primary-dark">GitHub</a>
-			<p>App to help staff at the MBSP to ease their processes in terms of file organizations and confirmation.
-			</p>
-		</div>
-		<div class="col shadow-sm extraProjectCard">
-			<img class="phone" src="img/phone view thumbnail/cryptoing.png">
-			<p class="fs-3">Cryptoing</p>
-			<a href="https://youtu.be/dv3aOndFGi0" class="btn px-3 btn-primary-dark">Demo</a>
-			<a href="https://docs.google.com/presentation/d/1o6bf0GbgtSfFaTU7uv6IqCN_NsJwf5FUHKhI1eX6f7Q/edit?usp=sharing"
-				class="btn px-3 btn-primary-dark">More Info</a>
-			<p>Cryptoing is my final year project that is in collaboration with AmBank. The app is to help investors
-				pick the most suitable cryptocurrency to invest in based on prediction data.
-			</p>
-		</div>
-	</div>
-
-	<!-- TOGGLE BUTTON -->
-	<button class="toggle-btn" id="toggleBtn" onclick="toggleProjects()">
-		Show More Projects
-	</button>
-
-	<!-- HIDDEN SECTION - Remaining cards -->
-	<div class="hidden-section" id="hiddenSection">
-		<div class="row">
-			<div class="col shadow-sm extraProjectCard">
-				<img class="phone" src="img/phone view thumbnail/expense tracker.png">
-				<p class="fs-3">Expense Tracker</p>
-				<a href="https://youtu.be/I05pYlc0DTI" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/expense-tracker" class="btn px-3 btn-primary-dark">GitHub</a>
-				<p>App that helps user track their daily expenses by recording it and getting the total of what they spent.
-				</p>
-			</div>
-			<div class="col shadow-sm extraProjectCard">
-				<img class="phone" src="img/phone view thumbnail/FairSplitter.png">
-				<p class="fs-3">FairSplitter</p>
-				<a href="https://youtu.be/DS0XGsoyrBw" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/billsplitter" class="btn px-3 btn-primary-dark">GitHub</a>
-				<a href="https://drive.google.com/file/d/1xQ3UKeKCWzfcbL5MUs1LKmgO7XUwJC0i/view?usp=sharing" class="btn px-3 btn-primary-dark">Download</a>
-				<p>App to help people in groups to split the bill efficiently. It includes shareable item purchases to ease
-					the splitting process especially when it comes to tax.
-				</p>
-			</div>
-			<div class="col shadow-sm extraProjectCard">
-				<img class="phone" src="img/phone view thumbnail/GoalTracker.png">
-				<p class="fs-3">Goal Tracker</p>
-				<a href="https://youtube.com/shorts/IsPu4bKEkpg?feature=share" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/RNCourse" class="btn px-3 btn-primary-dark">GitHub</a>
-				<p>A todo list like app that helps users keep track of their goals.
-				</p>
-			</div>
-		</div>
-		<div class="row">
-			<div class="col shadow-sm extraProjectCard">
-				<img class="phone" src="img/phone view thumbnail/Guessing game.png">
-				<p class="fs-3">Guessing Game</p>
-				<a href="https://youtube.com/shorts/q-prD4co9vE?feature=share" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/guess2" class="btn px-3 btn-primary-dark">GitHub</a>
-				<p>A game where user inputs a random number they chose then the computer player will make
-					guesses on what number the user picks</p>
-			</div>
-			<div class="col shadow-sm extraProjectCard">
-				<img class="phone" src="img/phone view thumbnail/KeretaCare.png">
-				<p class="fs-3">KeretaCare</p>
-				<a href="https://youtu.be/maknBg13fcg" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://docs.google.com/presentation/d/1WECz7kX0a9HcFdP4qoPlGm0HPDursvqCF2IaAR96nds/edit?usp=sharing"
-					class="btn px-3 btn-primary-dark">More Info</a>
-				<p>App for car owners to find the most suitable car workshops, service centers, car wash, etc.
-					According to their preference such as budget and location.
-				</p>
-			</div>
-			<div class="col shadow-sm extraProjectCard">
-				<img class="phone" src="img/phone view thumbnail/Recipe App.png">
-				<p class="fs-3">Recipe App</p>
-				<a href="https://youtube.com/shorts/GKawlB6pLE8?feature=share" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/meals" class="btn px-3 btn-primary-dark">GitHub</a>
-				<p>An app for user to find their favourite recipes based on the type of food their making.
-				</p>
-			</div>
-		</div>
-		<div class="row">
-			<div class="col shadow-sm extraProjectCard">
-				<img class="phone" src="img/phone view thumbnail/ColorTask.png">
-				<p class="fs-3">Colors Task</p>
-				<a href="https://youtube.com/shorts/KYDvvdha9lY?feature=share" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/ColorsTask" class="btn px-3 btn-primary-dark">GitHub</a>
-				<p>An app where user can click add color to add random colors to be displayed and when it is clicked 
-					it will notify them the color they chose. User can also remove last added color and see the largest 
-					number of items and current item count.
-				</p>
-			</div>
-			<div class="col shadow-sm extraProjectCard">
-				<img class="phone" src="img/phone view thumbnail/eldearly.png">
-				<p class="fs-3">Eldearly</p>
-				<a href="https://youtu.be/SdrDqFRwgxk" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://docs.google.com/presentation/d/1hr2d-MG5uJm6rDo8L1tR0I7VkRPudIGr6F8qMlQkg88/edit?usp=sharing" class="btn px-3 btn-primary-dark">More info</a>
-				<p>A solution that helps the elderly mainly on tackling issues such as aging in place and loneliness.
-				</p>
-			</div>
-		</div>
-
-		<div class="row">
-			<div class="col shadow-sm extraProjectCard">
-				<img src="img/laptop view thumbnail/sundry.png" height="150">
-				<p class="fs-3">Sundry-Laundry</p>
-				<a href="#" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/SunDry-Laundry" class="btn px-3 btn-primary-dark">GitHub</a>
-				<p>Help users determine humidity and temperature of surroundings and make prediction whether it will rain or
-					not.
-					Uses IoT such as DHT11 sensor and NodeMCU for connection to database.</p>
-			</div>
-			<div class="col shadow-sm extraProjectCard">
-				<img src="img/laptop view thumbnail/ringgit.png" height="150">
-				<p class="fs-3">Ringgit%</p>
-				<a href="https://youtu.be/SzdmD50setc" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/webapp1" class="btn px-3 btn-primary-dark">GitHub</a>
-				<p>Web Application where users can claim vouchers and rewards. Users(Company) can also upload their own
-					vouchers</p>
-			</div>
-			<div class="col shadow-sm extraProjectCard">
-				<img src="img/laptop view thumbnail/snaps.png" height="150">
-				<p class="fs-3">SNAPS by Pusat Pertanian Putra</p>
-				<a href="https://youtu.be/7OAW1SzHiYI" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/tpu" class="btn px-3 btn-primary-dark">GitHub</a>
-				<a href="https://qayim.github.io/tpu/" class="btn px-3 btn-primary-dark">Static
-					Website</a>
-				<p>Website for displaying products that Pusat Pertanian Putra offers as well as the services they offer.
-					A project for SSE4301 Team Project Software Engineering.
-				</p>
-			</div>
-
-		</div>
-
-		<div class="row">
-			<div class="col shadow-sm extraProjectCard">
-				<img src="img/laptop view thumbnail/kappei.png" height="150">
-				<p class="fs-3">Kappei</p>
-				<a href="#" class="btn px-3 btn-primary-dark">Demo</a>
-				<a href="https://github.com/qayim/kappei" class="btn px-3 btn-primary-dark">GitHub</a>
-				<p>Help users organize their favorite coffee. It includes the way to order the coffee,
-					the place that offers the coffee and the average price of the coffee.
-				</p>
-			</div>
-		</div>
-	</div>
-	<!--EXTRAS ENDS-->
-</section>
-
+	</footer>
+	<script src="js/projects.js"></script>
 	<script src="js/main.js"></script>
 </body>
 

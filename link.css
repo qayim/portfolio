@@ -1,53 +1,8 @@
-* {
-    padding: 0;
-    margin: 0;
-    font-family: 'Roboto', sans-serif;
-}
-
-body {
-    background-color: #ffffff;
-}
-
-a {
-    color: #ffffff;
-    text-decoration: none;
-}
-
-.main {
-    text-align: center;
-    margin: 2% auto;
-    padding: 2%;
-}
-
-.profile-photo {
-    width: 20%;
-}
-
-.linkbtn {
-    margin: 2% 0;
-    font-size: 220%;
-    border-radius: 20px;
-    border-color: #112D4E;
-    border-width: medium;
-    color: #112D4E;
-    background: #DBE2EF;
-}
-
-.tag {
-    font-size: 250%;
-    color: #112D4E;
-    font-weight: bold;
-}
-
-.name {
-    font-weight: bolder;
-    font-size: 270%;
-    color: #112D4E;
-}
-
-.desc,
-.edu {
-    font-weight: lighter;
-    font-size: 150%;
-    color: #112D4E;
-}
+/* Link page only. Shared styles are in index.css. */
+body { background: linear-gradient(var(--sky-1), var(--sky-2)) fixed; color: var(--sky-ink); }
+main { max-width: 440px; margin: 0 auto; padding: 48px 18px 64px; display: grid; gap: 12px; text-align: center; }
+main img { width: 150px; margin: 0 auto 8px; border-radius: 50%; background: #fff; }
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.25rem; margin-top: 26px; }
+.btn { width: 100%; }
+.btn:not(.fill) { border-color: var(--sky-ink); }
