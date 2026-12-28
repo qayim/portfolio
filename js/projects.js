@@ -10,6 +10,24 @@ const PROJECTS = [
 		links: [['Open the app', 'https://qayim.github.io/AIResumeBuilder/'], ['GitHub', 'https://github.com/qayim/AIResumeBuilder']]
 	},
 	{
+		name: 'Tourizz', in: ['ai', 'web', 'mobile'], steps: ['Friends add ideas and vote', 'AI fits them into each day', 'Scan a receipt, tap who ate what', 'Settle up in fewest payments'],
+		text: 'A trip planner for groups of friends, made for the phone. It keeps the itinerary, flights, stays and shared costs in one place, with an AI tour guide that knows the plan. Expenses can be added offline and sync later.',
+		made: 'Next.js, TypeScript, Supabase, Gemini with Google Maps, Web Push',
+		links: []
+	},
+	{
+		name: 'Fitlog', in: ['ai', 'web', 'mobile'], img: 'app-fitlog',
+		text: 'A fitness tracker for the iPhone Home Screen. Gemini estimates a meal from its photo, and an adaptive calorie budget spreads one big dinner over the next few days. The AI handles the fuzzy parts, while the budget and calorie-burn maths are plain, unit-tested code.',
+		made: 'Next.js, TypeScript, Supabase, Gemini, Web Push, built with Claude Code',
+		links: [['Read the post', 'https://www.linkedin.com/feed/update/urn:li:activity:7515689569502269440/']]
+	},
+	{
+		name: 'WhatsApp support bot', in: ['ai', 'web'], img: 'app-whatsapp-bot',
+		text: 'Users describe a problem in a normal message. The bot works out the issue, urgency and product, creates a complete Jira ticket and replies with its number in seconds. An admin dashboard manages the connection, users, rules and ticket log without touching code.',
+		made: 'Node.js, TypeScript, Gemini, WhatsApp Web, Jira',
+		links: [['Why I built it', 'https://www.linkedin.com/feed/update/urn:li:activity:7472505981042769920/'], ['The dashboard', 'https://www.linkedin.com/feed/update/urn:li:activity:7475743942571884544/']]
+	},
+	{
 		name: 'WhatsApp sales and support assistant', in: ['ai'], steps: ['Customer asks on WhatsApp', 'AI works out the intent', 'Answers from the knowledge base', 'Unsure? A human takes over'],
 		text: 'Product requirements for a multi-tenant assistant that answers from each business\'s own knowledge base, takes orders, and hands over to a person when confidence is low.',
 		made: 'Product design: Gemini, retrieval (RAG), MongoDB, Node.js',
@@ -20,6 +38,12 @@ const PROJECTS = [
 		text: 'My final year project, in collaboration with AmBank. It helps investors choose a suitable cryptocurrency using price predictions and sentiment.',
 		made: 'AI and machine learning',
 		links: [['Watch the demo', 'https://youtu.be/dv3aOndFGi0'], ['Slides', 'https://docs.google.com/presentation/d/1o6bf0GbgtSfFaTU7uv6IqCN_NsJwf5FUHKhI1eX6f7Q/edit?usp=sharing']]
+	},
+	{
+		name: 'Flight price tracker', in: ['web'], img: 'app-flight-tracker',
+		text: 'Watches Google Flights so nobody in the group has to. It builds each search straight from the URL instead of clicking through the form, and alerts everyone on WhatsApp at the same moment.',
+		made: 'Node.js, Playwright, WhatsApp',
+		links: [['Read the post', 'https://www.linkedin.com/feed/update/urn:li:activity:7503334626082344960/']]
 	},
 	{
 		name: 'MicToSpeaker', in: ['web'], img: 'app-mictospeaker',
